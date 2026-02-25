@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Account Creation Policy",
+    "content": "Users can create an account using a valid email address. The email must be verified before the account becomes fully active. Duplicate accounts using the same email are not allowed."
+  },
+  {
+    "id": "2",
+    "title": "Password Reset",
+    "content": "Users can reset their password from Settings > Security > Reset Password. A password reset link will be sent to the registered email address. The link expires after 30 minutes for security reasons."
+  },
+  {
+    "id": "3",
+    "title": "Two-Factor Authentication (2FA)",
+    "content": "Two-factor authentication can be enabled from Settings > Security > Two-Factor Authentication. Users can choose between SMS codes or an authenticator app. Once enabled, a code will be required at every new login."
+  },
+  {
+    "id": "4",
+    "title": "Refund and Cancellation Policy",
+    "content": "Customers can request a full refund within 30 days of purchase if the subscription has not been heavily used. Refunds are not available for payments older than 30 days. To cancel a subscription, users must navigate to Settings > Billing > Manage Subscription and select Cancel."
+  },
+  {
+    "id": "5",
+    "title": "Data Privacy and Retention",
+    "content": "We store user profile data, account settings, and billing history for as long as the account remains active. Users can request account deletion from Settings > Privacy > Delete Account. Upon deletion, personal data is anonymized and logs are retained only for security and compliance."
+  },
+  {
+    "id": "6",
+    "title": "Support Channels and Response Times",
+    "content": "Users can contact support via in-app chat, email, or the help center. Critical issues receive a response within 4 business hours. Standard inquiries are typically answered within 24 hours on business days."
+  }
+]
